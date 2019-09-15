@@ -10,7 +10,7 @@ If you don't download the compiler before running the code, it will fail:
 
 
 
-g++ install:
+gcc Compiler install:
 
 <img src="https://github.com/jcompiano/Practice/blob/master/images/gcc-install-complete.png" width="600">
 
@@ -21,25 +21,25 @@ g++ install:
 
 Happy Eclipse Build But Library Linker Error:
 
-<img src="https://github.com/jcompiano/Practice/blob/master/images/BuildComplete.png" width="600">
+<img src="https://github.com/jcompiano/Practice/blob/master/images/BuildComplete.png" width="800">
 
 Find location to iostream.h:
 
-<img src="https://github.com/jcompiano/Practice/blob/master/images/iostreamHeaderFile.png" width="600">
+<img src="https://github.com/jcompiano/Practice/blob/master/images/iostreamHeaderFile.png" width="800">
 
 
 
 Link the location:
 
-<img src="https://github.com/jcompiano/Practice/blob/master/images/linkToIostream.png" width="600">
+<img src="https://github.com/jcompiano/Practice/blob/master/images/linkToIostream.png" width="800">
 
 
 Close and open Eclipse and iostream link works:
 
-<img src="https://github.com/jcompiano/Practice/blob/master/images/iostreamFound.png" width="600">
+<img src="https://github.com/jcompiano/Practice/blob/master/images/iostreamFound.png" width="800">
 
 
 
 C++ runs successfully:
 
-<img src="https://github.com/jcompiano/Practice/blob/master/images/CodeRuns.png" width="600">
+<img src="https://github.com/jcompiano/Practice/blob/master/images/CodeRuns.png" width="800">
